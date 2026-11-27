@@ -16,7 +16,7 @@
 
 ## 1. Funktionsumfang
 
-[CertWarden](https://www.certwarden.com) ist Server, das ein ACME-basiertes Zertifikathandling mit einem Benutzerinterface verbindet. Der Server läuft vorzugsweise in einem Docker-Container.
+[CertWarden](https://www.certwarden.com) ist Server, das ein ACME-basiertes  Zertifikathandling mit einem Benutzerinterface verbindet. Der Server läuft vorzugsweise in einem Docker-Container.
 Mittels ACME-DNS kann ein gültiges Zereifikat von LetsEncrypt geholt werden ohne das ein HTTP-Zugriff erforderloch ist. Die GUI von Vertwarden ist recht verständlich, eine gewisse Vorstellung von Zertifikaten sollte vorhanden sein, aber nicht von LetsEncrypt, ACME o.ä.. Wildcard-Zertifikate (_*.\<meine Domain>_)
 Zertifikate werden automatisch frühzeitig erneuert (wohl 1/3 der Laufzeit vor Ablauf der Gültigkeit)
 
